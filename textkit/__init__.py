@@ -1,6 +1,5 @@
 """Tiny text utilities."""
 
-import os
 import re
 import unicodedata
 
