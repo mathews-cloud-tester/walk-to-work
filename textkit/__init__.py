@@ -19,6 +19,6 @@ def word_count(text: str) -> int:
 
 def truncate(text: str, limit: int) -> str:
     """Truncate text to at most limit characters, ellipsis-terminated."""
-    if len(text) < limit:
+    if len(text) <= limit:
         return text
     return text[: limit - 1] + "\u2026"
