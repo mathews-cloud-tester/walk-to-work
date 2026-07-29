@@ -6,6 +6,7 @@ Tiny text utilities with zero dependencies.
 
 - slugify \u2014 URL-safe slugs from arbitrary text
 - word_count \u2014 Count the words in a string
+- truncate \u2014 Shorten text to a character budget
 
 ## Usage
 
